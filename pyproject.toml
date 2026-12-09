@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "docassemble.PovertyScale"
-version = "2026.0.0"
+version = "2026.12.09"
 description = "Poverty scale data and helper functions for calculating income eligibility in the United States."
 readme = "README.md"
 authors = [
